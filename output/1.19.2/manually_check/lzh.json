@@ -1496,6 +1496,14 @@
     "new_en_us": "Something is hurt"
   },
   {
+    "old_key": "subtitles.entity.generic.splash",
+    "old_value": "撃水",
+    "old_en_us": "Splashing",
+    "new_key": "subtitles.entity.generic.splash",
+    "new_value": "瀺",
+    "new_en_us": "Something splashes"
+  },
+  {
     "old_key": "subtitles.entity.ghast.hurt",
     "old_value": "惡靈傷",
     "old_en_us": "Ghast hurts",

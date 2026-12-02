@@ -273,6 +273,13 @@
     "en_us": "Console Command"
   },
   {
+    "old_key": "advMode.mode.auto",
+    "old_value": "復",
+    "new_key": "advMode.mode.auto",
+    "new_value": "往復",
+    "en_us": "Repeat"
+  },
+  {
     "old_key": "advMode.mode.redstoneTriggered",
     "old_value": "啟以紅石",
     "new_key": "advMode.mode.redstoneTriggered",
@@ -5600,6 +5607,20 @@
     "en_us": "Diamond Boots"
   },
   {
+    "old_key": "item.minecraft.diamond_pickaxe",
+    "old_value": "金剛鎬",
+    "new_key": "item.minecraft.diamond_pickaxe",
+    "new_value": "金剛钁",
+    "en_us": "Diamond Pickaxe"
+  },
+  {
+    "old_key": "item.minecraft.diamond_shovel",
+    "old_value": "金剛鍁",
+    "new_key": "item.minecraft.diamond_shovel",
+    "new_value": "金剛鍬",
+    "en_us": "Diamond Shovel"
+  },
+  {
     "old_key": "item.minecraft.dried_kelp",
     "old_value": "乾海帶",
     "new_key": "item.minecraft.dried_kelp",
@@ -5705,6 +5726,20 @@
     "en_us": "Golden Carrot"
   },
   {
+    "old_key": "item.minecraft.golden_pickaxe",
+    "old_value": "金鎬",
+    "new_key": "item.minecraft.golden_pickaxe",
+    "new_value": "金钁",
+    "en_us": "Golden Pickaxe"
+  },
+  {
+    "old_key": "item.minecraft.golden_shovel",
+    "old_value": "金鍁",
+    "new_key": "item.minecraft.golden_shovel",
+    "new_value": "金鍬",
+    "en_us": "Golden Shovel"
+  },
+  {
     "old_key": "item.minecraft.honey_bottle",
     "old_value": "蜜瓶",
     "new_key": "item.minecraft.honey_bottle",
@@ -5724,6 +5759,20 @@
     "new_key": "item.minecraft.iron_boots",
     "new_value": "鐵鞾",
     "en_us": "Iron Boots"
+  },
+  {
+    "old_key": "item.minecraft.iron_pickaxe",
+    "old_value": "鐵鎬",
+    "new_key": "item.minecraft.iron_pickaxe",
+    "new_value": "鐵钁",
+    "en_us": "Iron Pickaxe"
+  },
+  {
+    "old_key": "item.minecraft.iron_shovel",
+    "old_value": "鐵鍁",
+    "new_key": "item.minecraft.iron_shovel",
+    "new_value": "鐵鍬",
+    "en_us": "Iron Shovel"
   },
   {
     "old_key": "item.minecraft.item_frame",
@@ -5801,6 +5850,20 @@
     "new_key": "item.minecraft.netherite_boots",
     "new_value": "玄鈺鞾",
     "en_us": "Netherite Boots"
+  },
+  {
+    "old_key": "item.minecraft.netherite_pickaxe",
+    "old_value": "玄鈺鎬",
+    "new_key": "item.minecraft.netherite_pickaxe",
+    "new_value": "玄鈺钁",
+    "en_us": "Netherite Pickaxe"
+  },
+  {
+    "old_key": "item.minecraft.netherite_shovel",
+    "old_value": "玄鈺鍁",
+    "new_key": "item.minecraft.netherite_shovel",
+    "new_value": "玄鈺鍬",
+    "en_us": "Netherite Shovel"
   },
   {
     "old_key": "item.minecraft.panda_spawn_egg",
@@ -5943,6 +6006,20 @@
     "en_us": "Splash Potion of Fire Resistance"
   },
   {
+    "old_key": "item.minecraft.stone_pickaxe",
+    "old_value": "石鎬",
+    "new_key": "item.minecraft.stone_pickaxe",
+    "new_value": "石钁",
+    "en_us": "Stone Pickaxe"
+  },
+  {
+    "old_key": "item.minecraft.stone_shovel",
+    "old_value": "石鍁",
+    "new_key": "item.minecraft.stone_shovel",
+    "new_value": "石鍬",
+    "en_us": "Stone Shovel"
+  },
+  {
     "old_key": "item.minecraft.string",
     "old_value": "線",
     "new_key": "item.minecraft.string",
@@ -5990,6 +6067,20 @@
     "new_key": "item.minecraft.wither_skeleton_spawn_egg",
     "new_value": "孳凋靈骷髏之卵",
     "en_us": "Wither Skeleton Spawn Egg"
+  },
+  {
+    "old_key": "item.minecraft.wooden_pickaxe",
+    "old_value": "木鎬",
+    "new_key": "item.minecraft.wooden_pickaxe",
+    "new_value": "木钁",
+    "en_us": "Wooden Pickaxe"
+  },
+  {
+    "old_key": "item.minecraft.wooden_shovel",
+    "old_value": "木鍁",
+    "new_key": "item.minecraft.wooden_shovel",
+    "new_value": "木鍬",
+    "en_us": "Wooden Shovel"
   },
   {
     "old_key": "item.minecraft.zombie_villager_spawn_egg",
@@ -7992,6 +8083,13 @@
     "new_key": "subtitles.item.lodestone_compass.lock",
     "new_value": "合司南於礠石",
     "en_us": "Lodestone Compass locks onto Lodestone"
+  },
+  {
+    "old_key": "subtitles.item.shovel.flatten",
+    "old_value": "鍁夷之",
+    "new_key": "subtitles.item.shovel.flatten",
+    "new_value": "鍬夷",
+    "en_us": "Shovel flattens"
   },
   {
     "old_key": "subtitles.item.trident.throw",

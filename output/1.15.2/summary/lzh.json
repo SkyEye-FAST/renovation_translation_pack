@@ -500,7 +500,7 @@
     "old_key": "advMode.mode.auto",
     "old_value": "複",
     "new_key": "advMode.mode.auto",
-    "new_value": "復",
+    "new_value": "往復",
     "en_us": "Repeat"
   },
   {
@@ -7528,15 +7528,8 @@
     "old_key": "item.minecraft.diamond_pickaxe",
     "old_value": "金刚镐",
     "new_key": "item.minecraft.diamond_pickaxe",
-    "new_value": "金剛鎬",
+    "new_value": "金剛钁",
     "en_us": "Diamond Pickaxe"
-  },
-  {
-    "old_key": "item.minecraft.diamond_shovel",
-    "old_value": "金剛鍬",
-    "new_key": "item.minecraft.diamond_shovel",
-    "new_value": "金剛鍁",
-    "en_us": "Diamond Shovel"
   },
   {
     "old_key": "item.minecraft.diamond_sword",
@@ -7770,6 +7763,20 @@
     "en_us": "Golden Helmet"
   },
   {
+    "old_key": "item.minecraft.golden_pickaxe",
+    "old_value": "金鎬",
+    "new_key": "item.minecraft.golden_pickaxe",
+    "new_value": "金钁",
+    "en_us": "Golden Pickaxe"
+  },
+  {
+    "old_key": "item.minecraft.golden_shovel",
+    "old_value": "金鍁",
+    "new_key": "item.minecraft.golden_shovel",
+    "new_value": "金鍬",
+    "en_us": "Golden Shovel"
+  },
+  {
     "old_key": "item.minecraft.heart_of_the_sea",
     "old_value": "四海之心",
     "new_key": "item.minecraft.heart_of_the_sea",
@@ -7824,6 +7831,20 @@
     "new_key": "item.minecraft.iron_nugget",
     "new_value": "鐵粒",
     "en_us": "Iron Nugget"
+  },
+  {
+    "old_key": "item.minecraft.iron_pickaxe",
+    "old_value": "鐵鎬",
+    "new_key": "item.minecraft.iron_pickaxe",
+    "new_value": "鐵钁",
+    "en_us": "Iron Pickaxe"
+  },
+  {
+    "old_key": "item.minecraft.iron_shovel",
+    "old_value": "鐵鍁",
+    "new_key": "item.minecraft.iron_shovel",
+    "new_value": "鐵鍬",
+    "en_us": "Iron Shovel"
   },
   {
     "old_key": "item.minecraft.item_frame",
@@ -8323,6 +8344,20 @@
     "en_us": "Splash Potion of Regeneration"
   },
   {
+    "old_key": "item.minecraft.stone_pickaxe",
+    "old_value": "石鎬",
+    "new_key": "item.minecraft.stone_pickaxe",
+    "new_value": "石钁",
+    "en_us": "Stone Pickaxe"
+  },
+  {
+    "old_key": "item.minecraft.stone_shovel",
+    "old_value": "石鍁",
+    "new_key": "item.minecraft.stone_shovel",
+    "new_value": "石鍬",
+    "en_us": "Stone Shovel"
+  },
+  {
     "old_key": "item.minecraft.string",
     "old_value": "絲線",
     "new_key": "item.minecraft.string",
@@ -8440,6 +8475,20 @@
     "new_key": "item.minecraft.wither_skeleton_spawn_egg",
     "new_value": "孳凋靈骷髏之卵",
     "en_us": "Wither Skeleton Spawn Egg"
+  },
+  {
+    "old_key": "item.minecraft.wooden_pickaxe",
+    "old_value": "木鎬",
+    "new_key": "item.minecraft.wooden_pickaxe",
+    "new_value": "木钁",
+    "en_us": "Wooden Pickaxe"
+  },
+  {
+    "old_key": "item.minecraft.wooden_shovel",
+    "old_value": "木鍁",
+    "new_key": "item.minecraft.wooden_shovel",
+    "new_value": "木鍬",
+    "en_us": "Wooden Shovel"
   },
   {
     "old_key": "item.minecraft.written_book",
@@ -11665,7 +11714,7 @@
     "old_key": "subtitles.item.shovel.flatten",
     "old_value": "鍬平",
     "new_key": "subtitles.item.shovel.flatten",
-    "new_value": "鍁夷之",
+    "new_value": "鍬夷",
     "en_us": "Shovel flattens"
   },
   {

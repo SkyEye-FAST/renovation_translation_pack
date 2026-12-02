@@ -148,7 +148,7 @@
     "old_value": "升卿之鎬",
     "old_en_us": "Upgrade your pickaxe",
     "new_key": "advancements.story.iron_tools.description",
-    "new_value": "昇汝之鎬",
+    "new_value": "昇爾钁",
     "new_en_us": "Upgrade your Pickaxe"
   },
   {
@@ -172,7 +172,7 @@
     "old_value": "攥鎬破巖",
     "old_en_us": "Mine stone with your new pickaxe",
     "new_key": "advancements.story.mine_stone.description",
-    "new_value": "採石以新鎬",
+    "new_value": "採石以新钁",
     "new_en_us": "Mine Stone with your new Pickaxe"
   },
   {
@@ -188,7 +188,7 @@
     "old_value": "益汝之鎬",
     "old_en_us": "Construct a better pickaxe",
     "new_key": "advancements.story.upgrade_tools.description",
-    "new_value": "作益善之鎬",
+    "new_value": "作益善之钁",
     "new_en_us": "Construct a better Pickaxe"
   },
   {
@@ -1318,6 +1318,14 @@
     "new_key": "subtitles.entity.generic.hurt",
     "new_value": "物傷",
     "new_en_us": "Something is hurt"
+  },
+  {
+    "old_key": "subtitles.entity.generic.splash",
+    "old_value": "撃水",
+    "old_en_us": "Splashing",
+    "new_key": "subtitles.entity.generic.splash",
+    "new_value": "瀺",
+    "new_en_us": "Something splashes"
   },
   {
     "old_key": "subtitles.entity.ghast.hurt",
