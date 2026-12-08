@@ -213,6 +213,7 @@
   "commands.forceload.removed.multiple": "已将%2$s中的%3$s至%4$s间的%1$s个区块取消强制加载",
   "commands.forceload.removed.single": "已将%2$s中的区块%1$s解除强制加载",
   "commands.forceload.toobig": "指定区域内区块过多（最大值为%s，但指定值为%s）",
+  "commands.function.success.single": "已执行函数“%2$s”中的%1$s条命令",
   "commands.gamemode.success.other": "已将%s的游戏模式改为%s",
   "commands.gamemode.success.self": "已将自己的游戏模式设置为%s",
   "commands.gamerule.set": "已将游戏规则%s设为%s",

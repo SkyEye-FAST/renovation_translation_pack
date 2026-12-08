@@ -344,6 +344,14 @@
     "new_en_us": "Too many chunks in the specified area (maximum %s, but specified %s)"
   },
   {
+    "old_key": "commands.function.success.single",
+    "old_value": "已执行函数%2$s中的%1$s条命令",
+    "old_en_us": "Executed %s commands from function '%s'",
+    "new_key": "commands.function.success.single",
+    "new_value": "已执行函数“%2$s”中的%1$s条命令",
+    "new_en_us": "Executed %s command(s) from function '%s'"
+  },
+  {
     "old_key": "commands.gamerule.set",
     "old_value": "游戏规则%s已被设为：%s",
     "old_en_us": "Gamerule %s is now set to: %s",

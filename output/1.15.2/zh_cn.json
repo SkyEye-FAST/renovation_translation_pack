@@ -176,6 +176,7 @@
   "commands.fill.success": "已成功填充%s个方块",
   "commands.fill.toobig": "指定区域内的方块过多（最大值为%s，但指定值为%s）",
   "commands.forceload.toobig": "指定区域内区块过多（最大值为%s，但指定值为%s）",
+  "commands.function.success.single": "已执行函数“%2$s”中的%1$s条命令",
   "commands.gamemode.success.other": "已将%s的游戏模式改为%s",
   "commands.gamemode.success.self": "已将自己的游戏模式设置为%s",
   "commands.gamerule.set": "已将游戏规则%s设为%s",

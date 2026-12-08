@@ -139,6 +139,7 @@
   "commands.fill.success": "已成功填充%s个方块",
   "commands.fill.toobig": "指定区域内的方块过多（最大值为%s，但指定值为%s）",
   "commands.forceload.toobig": "指定区域内区块过多（最大值为%s，但指定值为%s）",
+  "commands.function.success.single": "已执行函数“%2$s”中的%1$s条命令",
   "commands.gamerule.set": "已将游戏规则%s设为%s",
   "commands.item.block.set.success": "已用%4$s替换位于%1$s, %2$s, %3$s的槽位",
   "commands.item.entity.set.success.multiple": "已用%2$s替换%1$s个实体的槽位",
