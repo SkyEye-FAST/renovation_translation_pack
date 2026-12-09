@@ -931,6 +931,13 @@
     "en_us": "Cannot divide by zero"
   },
   {
+    "old_key": "arguments.operation.invalid",
+    "old_value": "是操作無效",
+    "new_key": "arguments.operation.invalid",
+    "new_value": "所爲無效",
+    "en_us": "Invalid operation"
+  },
+  {
     "old_key": "biome.minecraft.badlands",
     "old_value": "塬",
     "new_key": "biome.minecraft.badlands",

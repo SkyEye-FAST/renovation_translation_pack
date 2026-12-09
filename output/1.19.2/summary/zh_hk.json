@@ -507,7 +507,7 @@
     "old_key": "advancements.story.iron_tools.description",
     "old_value": "升級你嘅鎬",
     "new_key": "advancements.story.iron_tools.description",
-    "new_value": "升級你的鎬",
+    "new_value": "將鎬升級",
     "en_us": "Upgrade your Pickaxe"
   },
   {
@@ -528,7 +528,7 @@
     "old_key": "advancements.story.mine_stone.description",
     "old_value": "用你嘅新鎬挖掘石頭",
     "new_key": "advancements.story.mine_stone.description",
-    "new_value": "用你的新鎬挖掘石頭",
+    "new_value": "用新鎬挖掘石頭",
     "en_us": "Mine Stone with your new Pickaxe"
   },
   {

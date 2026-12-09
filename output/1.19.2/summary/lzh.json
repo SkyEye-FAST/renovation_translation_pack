@@ -735,6 +735,13 @@
     "en_us": "Scoreboard objective '%s' is read-only"
   },
   {
+    "old_key": "arguments.operation.invalid",
+    "old_value": "是操作無效",
+    "new_key": "arguments.operation.invalid",
+    "new_value": "所爲無效",
+    "en_us": "Invalid operation"
+  },
+  {
     "old_key": "attribute.name.generic.attack_knockback",
     "old_value": "擊而卻",
     "new_key": "attribute.name.generic.attack_knockback",
@@ -3050,6 +3057,13 @@
     "new_key": "block.minecraft.end_stone_bricks",
     "new_value": "終界石磚",
     "en_us": "End Stone Bricks"
+  },
+  {
+    "old_key": "block.minecraft.glow_lichen",
+    "old_value": "地踏爍菰",
+    "new_key": "block.minecraft.glow_lichen",
+    "new_value": "爍蘚",
+    "en_us": "Glow Lichen"
   },
   {
     "old_key": "block.minecraft.granite",
@@ -5523,6 +5537,13 @@
     "en_us": "Drop entity equipment"
   },
   {
+    "old_key": "gamerule.doLimitedCrafting",
+    "old_value": "需製以方",
+    "new_key": "gamerule.doLimitedCrafting",
+    "new_value": "須製以方",
+    "en_us": "Require recipe for crafting"
+  },
+  {
     "old_key": "gamerule.doMobLoot",
     "old_value": "生靈亡之落物",
     "new_key": "gamerule.doMobLoot",
@@ -5687,7 +5708,7 @@
     "old_key": "gui.abuseReport.send.service_unavailable",
     "old_value": "達檢舉之服務未成。請查是否已連網，而再試之。",
     "new_key": "gui.abuseReport.send.service_unavailable",
-    "new_value": "達檢舉之服務未成。請檢網連，而復試之。",
+    "new_value": "達檢舉之務未成。請檢網連，而復試之。",
     "en_us": "Unable to reach the Abuse Reporting service. Please make sure you are connected to the internet and try again."
   },
   {
@@ -5778,7 +5799,7 @@
     "old_key": "gui.socialInteractions.hidden_in_chat",
     "old_value": "欲隱%s之侃談",
     "new_key": "gui.socialInteractions.hidden_in_chat",
-    "new_value": "欲隱%s之論議",
+    "new_value": "將蔽%s之言",
     "en_us": "Chat messages from %s will be hidden"
   },
   {
@@ -5806,7 +5827,7 @@
     "old_key": "gui.socialInteractions.shown_in_chat",
     "old_value": "欲見%s之侃談",
     "new_key": "gui.socialInteractions.shown_in_chat",
-    "new_value": "欲見%s之論議",
+    "new_value": "將見%s之言",
     "en_us": "Chat messages from %s will be shown"
   },
   {
@@ -7159,6 +7180,13 @@
     "new_key": "options.online.title",
     "new_value": "眾戲置設",
     "en_us": "Online Options"
+  },
+  {
+    "old_key": "options.onlyShowSecureChat.tooltip",
+    "old_value": "他人之書，但示其確係自送且未改者。",
+    "new_key": "options.onlyShowSecureChat.tooltip",
+    "new_value": "他人之論議，但見其誠自言而未篡者。",
+    "en_us": "Only display messages from other players that can be verified to have been sent by that player, and have not been modified."
   },
   {
     "old_key": "options.pixel_value",

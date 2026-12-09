@@ -518,6 +518,13 @@
     "en_us": "Scoreboard objective '%s' is read-only"
   },
   {
+    "old_key": "arguments.operation.invalid",
+    "old_value": "是操作無效",
+    "new_key": "arguments.operation.invalid",
+    "new_value": "所爲無效",
+    "en_us": "Invalid operation"
+  },
+  {
     "old_key": "attribute.name.generic.attack_knockback",
     "old_value": "擊而卻",
     "new_key": "attribute.name.generic.attack_knockback",
@@ -4900,6 +4907,13 @@
     "en_us": "Drop entity equipment"
   },
   {
+    "old_key": "gamerule.doLimitedCrafting",
+    "old_value": "需製以方",
+    "new_key": "gamerule.doLimitedCrafting",
+    "new_value": "須製以方",
+    "en_us": "Require recipe for crafting"
+  },
+  {
     "old_key": "gamerule.doMobLoot",
     "old_value": "生靈亡之落物",
     "new_key": "gamerule.doMobLoot",
@@ -5036,7 +5050,7 @@
     "old_key": "gui.socialInteractions.hidden_in_chat",
     "old_value": "欲隱%s之侃談",
     "new_key": "gui.socialInteractions.hidden_in_chat",
-    "new_value": "欲隱%s之論議",
+    "new_value": "將蔽%s之言",
     "en_us": "Chat messages from %s will be hidden"
   },
   {
@@ -5064,7 +5078,7 @@
     "old_key": "gui.socialInteractions.shown_in_chat",
     "old_value": "欲見%s之侃談",
     "new_key": "gui.socialInteractions.shown_in_chat",
-    "new_value": "欲見%s之論議",
+    "new_value": "將見%s之言",
     "en_us": "Chat messages from %s will be shown"
   },
   {

@@ -984,6 +984,14 @@
     "new_en_us": "%s message(s) hidden"
   },
   {
+    "old_key": "gui.socialInteractions.tooltip.report.disabled",
+    "old_value": "檢舉服務不可用也",
+    "old_en_us": "The reporting service is unavailable",
+    "new_key": "gui.socialInteractions.tooltip.report.disabled",
+    "new_value": "檢舉之務不可用。",
+    "new_en_us": "The reporting service is unavailable."
+  },
+  {
     "old_key": "item_modifier.unknown",
     "old_value": "未知之物修飾符：%s",
     "old_en_us": "Unknown item modifier: %s",
@@ -1062,6 +1070,14 @@
     "new_key": "multiplayer.socialInteractions.not_available",
     "new_value": "交際但使於眾戲之生界",
     "new_en_us": "Social Interactions are only available in multiplayer worlds"
+  },
+  {
+    "old_key": "multiplayer.status.unrequested",
+    "old_value": "受未求之訊也",
+    "old_en_us": "Received unrequested status",
+    "new_key": "multiplayer.status.unrequested",
+    "new_value": "受未求之態",
+    "new_en_us": "Received an unrequested status"
   },
   {
     "old_key": "narration.button.usage.hovered",
@@ -1460,7 +1476,7 @@
     "old_value": "矢發",
     "old_en_us": "Arrow fired",
     "new_key": "subtitles.entity.arrow.shoot",
-    "new_value": "弓發",
+    "new_value": "弓射",
     "new_en_us": "Bow fires"
   },
   {
@@ -1494,14 +1510,6 @@
     "new_key": "subtitles.entity.generic.hurt",
     "new_value": "物傷",
     "new_en_us": "Something is hurt"
-  },
-  {
-    "old_key": "subtitles.entity.generic.splash",
-    "old_value": "撃水",
-    "old_en_us": "Splashing",
-    "new_key": "subtitles.entity.generic.splash",
-    "new_value": "瀺",
-    "new_en_us": "Something splashes"
   },
   {
     "old_key": "subtitles.entity.ghast.hurt",
@@ -1724,7 +1732,7 @@
     "old_value": "蠟塗",
     "old_en_us": "Wax on",
     "new_key": "subtitles.item.honeycomb.wax_on",
-    "new_value": "蠟引",
+    "new_value": "引蠟",
     "new_en_us": "Wax is applied"
   },
   {
