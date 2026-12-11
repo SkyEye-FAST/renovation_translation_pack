@@ -44,7 +44,7 @@
     "old_value": "豈非鐵鎬耶",
     "old_en_us": "Isn't It Iron Pick",
     "new_key": "advancements.story.iron_tools.title",
-    "new_value": "此非鐵鎬邪？",
+    "new_value": "此非鐵钁邪？",
     "new_en_us": "Isn't It Iron Pick?"
   },
   {
@@ -904,6 +904,14 @@
     "new_en_us": "Self-harm or suicide"
   },
   {
+    "old_key": "gui.abuseReport.send.json_error",
+    "old_value": "遇舛格之載於送檢舉時。",
+    "old_en_us": "Encountered malformed payload while sending your report.",
+    "new_key": "gui.abuseReport.send.json_error",
+    "new_value": "遇舛格之荷於送檢舉時。",
+    "new_en_us": "Encountered a malformed payload while sending your report."
+  },
+  {
     "old_key": "gui.abuseReport.sending.title",
     "old_value": "方送檢舉...",
     "old_en_us": "Sending your report...",
@@ -990,6 +998,22 @@
     "new_key": "gui.socialInteractions.tooltip.report.disabled",
     "new_value": "檢舉之務不可用。",
     "new_en_us": "The reporting service is unavailable."
+  },
+  {
+    "old_key": "gui.socialInteractions.tooltip.report.no_messages",
+    "old_value": "戲者%s無可檢舉之論議",
+    "old_en_us": "No reportable messages from player %s",
+    "new_key": "gui.socialInteractions.tooltip.report.no_messages",
+    "new_value": "戲者%s無可檢舉之言。",
+    "new_en_us": "No reportable messages from player %s."
+  },
+  {
+    "old_key": "gui.socialInteractions.tooltip.report.not_reportable",
+    "old_value": "檢舉戲者未成，伺服器弗能證其論議",
+    "old_en_us": "This player can't be reported, because their chat messages can't be verified on this server",
+    "new_key": "gui.socialInteractions.tooltip.report.not_reportable",
+    "new_value": "檢舉戲者未成，蓋伺服器弗能驗其論議。",
+    "new_en_us": "This player can't be reported because their chat messages can't be verified on this server."
   },
   {
     "old_key": "item_modifier.unknown",
@@ -1228,7 +1252,7 @@
     "old_value": "他方之伺服器，或傳諸非禮之訊。\n選項既開，若名相符，則蔽戲者。",
     "old_en_us": "3rd-party Servers may send chat messages in non-standard formats.\nWith this option on: hidden players will be matched based on chat sender names.",
     "new_key": "options.hideMatchedNames.tooltip",
-    "new_value": "外黨之伺服器，或傳諸非禮之訊。\n選項既開，名之相符，則緘戲者。",
+    "new_value": "外黨之伺服器，或傳諸非禮之訊。\n選項既開，名之相符，則蔽戲者。",
     "new_en_us": "Third-party servers may send chat messages in non-standard formats.\nWith this option on, muted players will be matched based on chat sender names."
   },
   {

@@ -6902,6 +6902,13 @@
     "en_us": "Play Multiplayer"
   },
   {
+    "old_key": "multiplayer.unsecureserver.toast.title",
+    "old_value": "弗能證其論議",
+    "new_key": "multiplayer.unsecureserver.toast.title",
+    "new_value": "弗能驗其論議",
+    "en_us": "Chat messages can't be verified"
+  },
+  {
     "old_key": "multiplayerWarning.header",
     "old_value": "誡： 外黨之衆戲",
     "new_key": "multiplayerWarning.header",
@@ -7185,7 +7192,7 @@
     "old_key": "options.onlyShowSecureChat.tooltip",
     "old_value": "他人之書，但示其確係自送且未改者。",
     "new_key": "options.onlyShowSecureChat.tooltip",
-    "new_value": "他人之論議，但見其誠自言而未篡者。",
+    "new_value": "他人之論議，但見其誠驗自言而未篡者。",
     "en_us": "Only display messages from other players that can be verified to have been sent by that player, and have not been modified."
   },
   {
